@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Daily Trends Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+margin:0;
+}
+
+header{
+padding:20px;
+font-size:28px;
+font-weight:bold;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+padding:40px;
+}
+
+.card{
+background:white;
+color:black;
+border-radius:15px;
+padding:25px;
+box-shadow:0 8px 25px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#2c5364;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1e3c72;
+}
+
+.footer{
+margin-top:20px;
+opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>🔥 Daily Social Media Trends</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Instagram Trends</h2>
+<p>See trending reels and posts</p>
+<button onclick="openTrend('instagram')">View Trends</button>
+</div>
+
+<div class="card">
+<h2>TikTok Trends</h2>
+<p>Trending videos today</p>
+<button onclick="openTrend('tiktok')">View Trends</button>
+</div>
+
+<div class="card">
+<h2>Twitter/X Trends</h2>
+<p>Today's trending hashtags</p>
+<button onclick="openTrend('twitter')">View Trends</button>
+</div>
+
+<div class="card">
+<h2>Facebook Watch</h2>
+<p>Trending videos</p>
+<button onclick="openTrend('facebook')">View Trends</button>
+</div>
+
+<div class="card">
+<h2>Google Trends</h2>
+<p>Search trends of the day</p>
+<button onclick="openTrend('google')">View Trends</button>
+</div>
+
+</div>
+
+<div class="footer">
+Updated automatically by visiting each platform's trend page
+</div>
+
+<script>
+
+function openTrend(platform){
+
+if(platform === "instagram"){
+window.open("https://www.instagram.com/explore/","_blank");
+}
+
+if(platform === "tiktok"){
+window.open("https://www.tiktok.com/discover","_blank");
+}
+
+if(platform === "twitter"){
+window.open("https://twitter.com/explore/tabs/trending","_blank");
+}
+
+if(platform === "facebook"){
+window.open("https://www.facebook.com/watch","_blank");
+}
+
+if(platform === "google"){
+window.open("https://trends.google.com/trends/trendingsearches","_blank");
+}
+
+}
+
+</script>
+
+</body>
+</html>
